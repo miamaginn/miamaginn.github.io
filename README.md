@@ -2,7 +2,7 @@
 
 Mia's portfolio. Visitors walk a winding trail through a low-poly 3D landscape as they scroll, chasing a little pink bug past an about card, three projects, essays and social links. At the end you catch the bug and it radiates hearts. **Skip the chase** opens a plain page with everything on it.
 
-It's a static site with no build step.
+It's a static site with no build step. It opens on the plain page; **Take The Scenic Route** (or `#scenic-route`) opens the 3D walk.
 
 ## Files
 
@@ -64,3 +64,19 @@ Live at https://miamaginn.github.io (GitHub Pages, deployed from `main`). If you
 - **Reduced motion:** with `prefers-reduced-motion`, the walk stays but the bird flutter, bug scuttling, floating hearts, card bobbing, orbiting links, hover lifts and long fade-ins are turned off, and jump links scroll instantly.
 - **Low-end devices** (4 or fewer CPU cores, or 3 GB or less memory) get fewer trees and a lower pixel ratio. Same look, lighter load.
 - **Keyboard and screen readers:** every stop stays in the accessibility tree; tabbing to a link in a stop walks the camera there.
+
+## Search engines and AI answers (SEO/AEO)
+
+After changing anything in the `SITE` object, run:
+
+```
+node tools/seo.js
+```
+
+It refreshes the structured data (JSON-LD) in `<head>`, a static, crawlable copy of the plain page inside `<main id="all">` (crawlers and AI tools that don't run JavaScript read this), `llms.txt`, `sitemap.xml` and `robots.txt`. Set `SITE.fullName` if you want your full name used in search results.
+
+## Performance notes
+
+- The site opens on the plain page; three.js (about 540 KB) only loads when someone taps **Take The Scenic Route** (it starts downloading as soon as they hover or touch the button).
+- Lenis (loaded from unpkg) smooths mouse-wheel and trackpad scrolling. Touch scrolling on phones stays native, and Lenis is skipped for visitors who prefer reduced motion.
+- Slideshow images and TikTok players load lazily; off-screen plain-page sections skip rendering until they're scrolled near.
