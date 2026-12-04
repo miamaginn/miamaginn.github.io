@@ -13,16 +13,16 @@ Site: https://miamaginn.github.io/ (opens on a plain page; "Take The Scenic Rout
 - **Binge** (Web app): https://binge-eta.vercel.app/
   Rank your favorite TV shows with your friends! See how your tastes compare, browse global rankings, and filter by platform, episode length, series type and more to find your next show.
   Built with: Claude Code, GitHub, Vercel, Supabase
-- **Rank LA** (Vibe-coded site): https://rankla.io/
+- **Rank LA** (Website): https://rankla.io/
   My very first project! A site where anyone in LA can rank their 100 favorite places in any category, no matter how specific, and add new categories of their own.
   Built with: Claude Code, GitHub, Vercel
-- **Digital Scrapbook Travel Shelf** (Vibe-coded site) (personal project, not public)
+- **Digital Scrapbook Travel Shelf** (Personal Project) (personal project, not public)
   A personal project so I can create a digital scrapbook for every trip I take this year.
   Built with: Claude Code, GitHub, Vercel, Supabase
-- **Chicken Hunt** (Vibe-coded site): https://chickenhunt-coral.vercel.app/
+- **Chicken Hunt** (Website): https://chickenhunt-coral.vercel.app/
   A site I custom built for my fiancé's and my birthday party: a bar-hopping game called Chicken Hunt!
   Built with: Claude Code, GitHub, Vercel, Supabase
-- **Lifely** (Web app) (personal project, not public)
+- **Lifely** (Personal Project) (personal project, not public)
   A personal life-admin dashboard connected to Instinct, an AI agent that updates me daily on my schedule, to-do items, chores and any upcoming travel.
   Built with: Claude Code, GitHub, Vercel
 
