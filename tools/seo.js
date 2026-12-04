@@ -8,7 +8,7 @@ const fs = require("fs");
 const path = require("path");
 
 const ROOT = path.join(__dirname, "..");
-const URL = "https://miamaginn.github.io/";
+const URL = "https://mithinks.github.io/";
 const file = path.join(ROOT, "index.html");
 let html = fs.readFileSync(file, "utf8");
 

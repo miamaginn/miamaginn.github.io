@@ -6,7 +6,7 @@ Born and raised in Boston, I moved to LA to study Economics and NGOs & Social Ch
 
 Here you'll find the websites and web apps I've been building, along with the articles I've been writing on Substack, and links to check out my vibe-coding journey.
 
-Site: https://miamaginn.github.io/ (opens on a plain page; "Take The Scenic Route" opens an interactive 3D walk through the same content).
+Site: https://mithinks.github.io/ (opens on a plain page; "Take The Scenic Route" opens an interactive 3D walk through the same content).
 
 ## Projects
 
@@ -36,4 +36,4 @@ Site: https://miamaginn.github.io/ (opens on a plain page; "Take The Scenic Rout
 
 - Substack: https://substack.com/@mithinks
 - TikTok: https://www.tiktok.com/@heyyyyitsmi
-- Contact: use the Contact Me form on https://miamaginn.github.io/
+- Contact: use the Contact Me form on https://mithinks.github.io/

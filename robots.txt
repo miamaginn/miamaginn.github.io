@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://miamaginn.github.io/sitemap.xml
+Sitemap: https://mithinks.github.io/sitemap.xml
