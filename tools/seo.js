@@ -26,6 +26,7 @@ const sameAs = [...new Set(SITE.socials.map(s => s.url).filter(u => /^https?:/.t
 
 /* ---------- JSON-LD ---------- */
 const person = {"@type": "Person", "@id": URL + "#person", name, url: URL, description: strip(SITE.tagline),
+  ...(SITE.photo ? {image: abs(SITE.photo)} : {}),
   knowsAbout: ["Vibe coding", "Web development", "Web apps", "Economics", "Technology", "Culture"], sameAs};
 const graph = [
   person,
